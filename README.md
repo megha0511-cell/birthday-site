@@ -8,7 +8,7 @@ Built with simple **HTML, CSS, and a lot of friendship** 💙
 ## 🌐 Live Website
 
 View it here:
-https://megha0511-cell.github.io/birthday-site/
+https://kriti0511-cell.github.io/birthday-site/
 
 ## 📸 What's Inside
 
